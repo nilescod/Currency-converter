@@ -1,8 +1,29 @@
-# React + Vite
+# 💱 Currency Converter Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Currency Converter** web application that allows users to convert values between different currencies in real time using a public exchange rate API. The app is built with **Vite**, **JavaScript**, and **Tailwind CSS** for fast performance and clean UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+
+- 🔄 Real-time currency conversion using live exchange rates
+- 🌍 Supports multiple international currencies
+- ⚡ Fast build and hot reload powered by Vite
+- 🎨 Responsive and modern UI using Tailwind CSS
+- 🧮 Accurate calculations with instant updates
+- 📱 Works seamlessly on desktop and mobile devices
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML, JavaScript  
+- **Styling:** Tailwind CSS  
+- **Build Tool:** Vite  
+- **API:** Public Currency Exchange Rate API  
+- **Version Control:** Git & GitHub  
+
+---
+
+
+
